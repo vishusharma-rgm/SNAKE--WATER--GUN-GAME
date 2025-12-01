@@ -1,7 +1,7 @@
 
 import random
 #  1 for sanke
-# 0 for gun
+# 0 for gun AND 
 # -1 for water
 
 computer = random. choice([-1, 0, 1])
